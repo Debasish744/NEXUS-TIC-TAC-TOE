@@ -1,0 +1,83 @@
+{
+  "entities": {
+    "rooms": {
+      "title": "Rooms",
+      "description": "Realtime online Tic-Tac-Toe game rooms",
+      "type": "object",
+      "properties": {
+        "hostPlayer": {
+          "type": "string",
+          "description": "User ID of host"
+        },
+        "guestPlayer": {
+          "type": "string",
+          "type_extension": "nullable",
+          "description": "User ID of guest"
+        },
+        "hostSymbol": {
+          "type": "string",
+          "description": "Symbol for host (X or O)"
+        },
+        "guestSymbol": {
+          "type": "string",
+          "description": "Symbol for guest (O or X)"
+        },
+        "hostName": {
+          "type": "string",
+          "description": "Host display name"
+        },
+        "guestName": {
+          "type": "string",
+          "type_extension": "nullable",
+          "description": "Guest display name"
+        },
+        "status": {
+          "type": "string",
+          "description": "Status of room: waiting, playing, finished"
+        },
+        "board": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "Flat 9-element array representing grid cells ('X', 'O', or '')"
+        },
+        "currentTurn": {
+          "type": "string",
+          "description": "Current turn: X or O"
+        },
+        "winner": {
+          "type": "string",
+          "type_extension": "nullable",
+          "description": "Winner symbol ('X', 'O', 'D' for draw, or null)"
+        },
+        "winningLine": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "type_extension": "nullable",
+          "description": "Array of winning cell indices"
+        },
+        "rematchRequestedBy": {
+          "type": "string",
+          "type_extension": "nullable",
+          "description": "User ID who requested a rematch"
+        },
+        "isPublic": {
+          "type": "boolean",
+          "description": "Whether room is available for quick match"
+        },
+        "createdAt": {
+          "type": "number",
+          "description": "Timestamp of creation"
+        },
+        "updatedAt": {
+          "type": "number",
+          "description": "Timestamp of last update"
+        }
+      },
+      "required": ["hostPlayer", "hostSymbol", "guestSymbol", "status", "board", "currentTurn", "isPublic"]
+    }
+  }
+}
