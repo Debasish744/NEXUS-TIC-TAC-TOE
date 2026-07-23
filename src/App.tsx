@@ -1,5 +1,5 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
-import { Settings, Volume2, VolumeX, RotateCcw, Bot, Users, Activity, Terminal, Globe, Wifi } from 'lucide-react';
+import { Settings, Volume2, VolumeX, RotateCcw, Bot, Users, Activity, Terminal, Globe, Wifi, ExternalLink, Sparkles } from 'lucide-react';
 import { ChalkGrid } from './components/ChalkGrid';
 import { TallyBoard } from './components/TallyBoard';
 import { GameSettings } from './components/GameSettings';
@@ -370,6 +370,19 @@ export default function App() {
         </div>
 
         <div className="flex items-center gap-2.5">
+          {/* AI Studio Link Pill */}
+          <a
+            href="https://ai.studio/build/0a8bb365-b605-46dd-861a-9271455365e0"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hidden sm:flex items-center gap-1.5 bg-gradient-to-r from-blue-600/20 to-purple-600/20 hover:from-blue-600/30 hover:to-purple-600/30 border border-blue-400/40 rounded-full px-3 py-1.5 text-[10px] font-mono font-extrabold uppercase tracking-widest text-blue-300 transition-all shadow-sm"
+            title="View applet on Google AI Studio"
+          >
+            <Sparkles className="w-3.5 h-3.5 text-blue-400" />
+            <span>AI Studio</span>
+            <ExternalLink className="w-3 h-3 text-slate-400" />
+          </a>
+
           {/* Online Match Indicator Pill */}
           <button
             onClick={() => setIsLobbyOpen(true)}
@@ -684,7 +697,15 @@ export default function App() {
 
       {/* Footer */}
       <footer className="px-4 sm:px-8 md:px-12 py-4 border-t border-white/5 flex flex-col sm:flex-row justify-between items-center gap-2 text-[10px] font-mono uppercase tracking-[0.2em] text-slate-400 relative z-10">
-        <span>Sequence Hash: 7e4f-22a1-bdc3</span>
+        <a
+          href="https://ai.studio/build/0a8bb365-b605-46dd-861a-9271455365e0"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:text-blue-400 transition-colors flex items-center gap-1 text-slate-400"
+        >
+          <Sparkles className="w-3 h-3 text-blue-400" />
+          <span>Built on Google AI Studio</span>
+        </a>
         <span>© 2026 NEXUS COMPUTING SYSTEMS</span>
         <span className="flex items-center gap-1">
           <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 inline-block"></span>

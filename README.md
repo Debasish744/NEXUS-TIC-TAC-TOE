@@ -1,5 +1,8 @@
 # Nexus Tic-Tac-Toe 🎮
 
+[![Open in Google AI Studio](https://img.shields.io/badge/Google_AI_Studio-View_Live_App-4285F4?style=for-the-badge&logo=google&logoColor=white)](https://ais-pre-57c5gkyv5pxhsj3l5u5jiw-7091505717.asia-southeast1.run.app)
+[![Build in AI Studio](https://img.shields.io/badge/AI_Studio-Open_Applet-34A853?style=for-the-badge&logo=googlecloud&logoColor=white)](https://ai.studio/build/0a8bb365-b605-46dd-861a-9271455365e0)
+
 [![React](https://img.shields.io/badge/React-19.0-61DAFB?logo=react&logoColor=black)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.8-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
@@ -7,6 +10,19 @@
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **Nexus Tic-Tac-Toe** is a feature-packed web application featuring **Realtime Online Multiplayer**, an **Unbeatable Minimax AI Engine**, and **Local Pass & Play**. Built with modern React 19, Tailwind CSS v4, Motion animations, and Firebase Firestore, it brings a sleek dark chalkboard aesthetic to life with interactive sound effects and telemetry logging.
+
+> ⚡ **Live Demo**: [Open Nexus Tic-Tac-Toe on Google AI Studio](https://ais-pre-57c5gkyv5pxhsj3l5u5jiw-7091505717.asia-southeast1.run.app)
+
+---
+
+## 🌐 View Live on Google AI Studio
+
+You can launch and interact with the live application instantly without any local setup:
+
+| Resource | Link |
+| :--- | :--- |
+| 🚀 **Live Web Application** | [ais-pre-57c5gkyv5pxhsj3l5u5jiw-7091505717.asia-southeast1.run.app](https://ais-pre-57c5gkyv5pxhsj3l5u5jiw-7091505717.asia-southeast1.run.app) |
+| 🛠️ **Google AI Studio Applet** | [ai.studio/build/0a8bb365-b605-46dd-861a-9271455365e0](https://ai.studio/build/0a8bb365-b605-46dd-861a-9271455365e0) |
 
 ---
 
